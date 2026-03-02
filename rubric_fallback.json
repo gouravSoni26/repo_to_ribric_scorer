@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Code Quality",
+    "description": "Is the code clean, readable, and well-structured? Are there meaningful variable names, proper indentation, and comments where needed?",
+    "max_points": 25
+  },
+  {
+    "name": "Prompt Design",
+    "description": "Are prompts well-crafted, specific, and stored as variables or config rather than hardcoded strings? Is there evidence of prompt engineering best practices?",
+    "max_points": 25
+  },
+  {
+    "name": "Implementation",
+    "description": "Does the application actually work end-to-end? Is the core feature implemented and functional based on the README description?",
+    "max_points": 25
+  },
+  {
+    "name": "Documentation",
+    "description": "Is the README clear and complete? Does it explain what the project does, how to run it, and any setup steps?",
+    "max_points": 25
+  }
+]
